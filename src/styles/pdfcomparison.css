@@ -1,0 +1,1002 @@
+/* ================= PAGE ================= */
+
+.pdf-page{
+    width: 100%;
+    height: 100%;
+    
+
+    padding: 10px 24px 24px 24px;
+    border-radius:18px;
+
+    overflow:auto;
+
+    background:
+    radial-gradient(circle at 10% 20%, rgba(214,198,255,.55), transparent 35%),
+    radial-gradient(circle at 30% 75%, rgba(245,206,226,.45), transparent 35%),
+    radial-gradient(circle at 85% 25%, rgba(194,217,248,.45), transparent 30%),
+    linear-gradient(
+        135deg,
+        #F2ECFF 0%,
+        #F6E6F4 30%,
+        #FAF4F7 60%,
+        #EEF5FF 100%
+    );
+}
+
+/* ================= HEADER ================= */
+
+.pdf-header {
+    display: flex;
+    flex-direction: column;   /* Keeps the title row and subtitle stacked vertically */
+    align-items: center;      /* Centers the entire block horizontally */
+    text-align: center;
+    gap: 8px;                 /* Clean spacing between title row and subtitle */
+    margin-bottom: 45px;
+    width: 100%;
+}
+.pdf-title-container {
+    display: flex;
+    flex-direction: row;      /* Places icon and text side-by-side */
+    align-items: center;      /* Align them perfectly straight through the middle */
+    justify-content: center;  /* Keeps the group centered on the page */
+    gap: 16px;                /* Perfect breathing room between icon and text */
+}
+.pdf-header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #423F7B;
+    margin: 0;                /* Removes any default browser margins shaking the layout */
+}
+.pdf-header p {
+    font-size: 16px;
+    color: #7E89AE;
+    margin: 0;
+    font-weight: 500;
+}
+.logo-box{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#AFC7E9;
+
+    box-shadow:
+    0 10px 25px rgba(175,199,233,.45);
+   
+}
+
+.pdf-heading{
+
+    margin:0;
+
+    color:#ad62b0;
+
+    font-size:32px;
+
+    font-weight:700;
+}
+
+.pdf-subtitle{
+
+    margin:0;
+
+    color:#7b58a2;
+
+    font-size:16px;
+}
+
+/* ================= TWO PANELS ================= */
+
+.comparison-container{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:24px;
+}
+
+.comparison-card{
+
+    background:white;
+
+    border-radius:24px;
+
+    padding:28px;
+
+    min-height:520px;
+
+    border:1px solid #ECEFF6;
+
+    box-shadow:0 16px 40px rgba(62,74,107,.08);
+}
+
+/* ================= TITLES ================= */
+
+.section-title{
+
+    color:#ad62b0;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    margin-bottom:20px;
+}
+
+/* ================= RESULT ================= */
+
+.result-placeholder{
+
+    height:480px;
+
+    border-radius:20px;
+
+    border:2px dashed #CDB7E6;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#7b58a2;
+
+    font-size:18px;
+
+    background:#FCFAFE;
+}
+/* =========================================
+   NEW WORKSPACE
+========================================= */
+.workspace-top{
+
+    display:grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap:32px;
+
+    align-items:start;
+
+    margin-bottom:24px;
+}
+/* LEFT SIDE */
+
+.workspace-left{
+
+    display:flex;
+
+    flex-direction:column;
+}
+.pdf-label{
+
+    color:#423F7B;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+}
+
+.pdf-input{
+
+    height:56px;
+
+    border-radius:14px;
+    border: 1px solid #CDB7E6; /* Added subtle theme color to the input borders */
+    padding: 0 16px;
+    outline: none;
+}
+
+.pdf-description {
+    flex-grow: 1;
+    height: 140px;
+    min-height: 140px; /* Fits parallel cleanly alongside the tall upload box setup */
+    resize: none;
+    border-radius: 12px;
+    border: 1px solid #CDB7E6;
+    padding: 16px;
+    outline: none;
+}
+/* RIGHT SIDE */
+
+.workspace-right{
+
+    display:flex;
+
+    flex-direction:column;
+}
+.workspace-left .section-title,
+.workspace-right .section-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ad62b0;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.optional-text-heading {
+    font-size: 16px;
+    font-weight: 500;
+    color: #7b58a2;
+    opacity: 0.8;
+}
+/* Upload Box */
+
+.workspace-right .upload-box {
+    width: 100%;
+    height: auto;
+    min-height: 240px;
+    border: 2px dashed #CDB7E6;
+    border-radius: 18px;
+    background: #FCFAFE;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 28px;
+    padding: 24px;
+}
+.pdf-file-input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: #7E89AE;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 14px;
+    width: auto;
+    text-align: center;
+}
+.pdf-file-input::file-selector-button {
+    border: none;
+    background: #F0E6FF;        /* Light premium purple tint instead of dull grey */
+    color: #7b58a2;              /* Muted dark purple text color */
+    padding: 10px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid #E6DDF7;
+    display: block;              /* Forces "No file chosen" text to wrap underneath */
+    margin: 0 auto;              /* Perfect center alignment alignment */
+}
+.pdf-file-input::file-selector-button:hover {
+    background: #7b58a2;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(123, 88, 162, 0.15);
+}
+/* Button */
+.workspace-right .upload-button{
+
+    width:100%;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#8D72A6,#B88AC7);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 8px 18px rgba(141,114,166,.22);
+}
+
+.workspace-right .upload-button:hover{
+
+    transform:translateY(-2px);
+
+    background:linear-gradient(135deg,#7C6297,#AA7FBA);
+}
+
+/* Description */
+
+
+/* =========================================
+   QUICK GUIDE
+========================================= */
+
+.quick-guide{
+
+    margin-top:auto;
+
+    width:100%;
+
+    background:#F8F5FD;
+
+    border:1px solid #E6DDF7;
+
+    border-radius:18px;
+
+    padding:22px;
+}
+
+.guide-title{
+
+    margin:0 0 18px;
+
+    color:#8D72A6;
+
+    font-size:20px;
+
+    font-weight:700;
+}
+
+.guide-item{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:12px;
+
+    margin-bottom:14px;
+
+    color:#5F5C80;
+
+    line-height:1.6;
+
+    font-size:15px;
+}
+
+.guide-item:last-child{
+
+    margin-bottom:0;
+}
+/* ================= UPLOAD ================= */
+
+.upload-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    width:100%;
+
+    height:100%;
+
+    background:#ffffff;
+
+    border-radius:24px;
+
+    padding:28px;
+
+    border:1px solid #ECEFF6;
+
+    box-shadow:0 18px 45px rgba(62,74,107,.08);
+
+    overflow:hidden;
+}
+.upload-icon{
+
+    color:#AFC7E9;
+
+    margin-bottom:14px;
+}
+
+.upload-text{
+
+    color:#423F7B;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+}
+
+.upload-small{
+
+    color:#7b58a2;
+
+    margin-bottom:25px;
+}
+
+
+
+
+
+
+.upload-layout{
+
+    display:grid;
+
+    grid-template-columns:360px 1fr;
+
+    gap:20px;
+
+    align-items:stretch;
+
+    height:calc(100vh - 150px);
+}
+
+.upload-panel{
+display: flex;
+    flex-direction: column; /* Force workspace-top and quick-guide to stack vertically */
+    gap: 32px;             /* Clean vertical spacing between form elements and guide */
+    height: 100%;
+    background:#fff;
+    border-radius:24px;
+    padding:28px;
+    border:1px solid #ECEFF6;
+    box-shadow:0 20px 50px rgba(62,74,107,.08);
+}
+
+.selected-file{
+    margin-top:15px;
+    color:#423f7b;
+    font-weight:600;
+}
+
+
+/* ================= History  ================= */
+/* ================= HISTORY ================= */
+
+.history-panel{
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:100%;
+
+    background:#ffffff;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 28px rgba(35,43,90,.08);
+}
+
+.history-header{
+    padding:28px;
+    border-bottom:1px solid #ECEFF6;
+}
+
+.history-title{
+    font-size:24px;
+    font-weight:700;
+    color:#5A4CA8;
+    margin-bottom:18px;
+}
+
+.history-search-input{
+    width:100%;
+    padding:13px 16px;
+    border:none;
+    outline:none;
+    border-radius:14px;
+    background:#F6F4FC;
+}
+
+.history-search-input::placeholder{
+    color:#9A96B6;
+}
+
+.history-list{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:16px;
+}
+.history-list::-webkit-scrollbar{
+
+    width:6px;
+}
+
+.history-list::-webkit-scrollbar-thumb{
+
+    background:#d5d9ef;
+
+    border-radius:10px;
+}
+
+.history-list::-webkit-scrollbar-track{
+
+    background:transparent;
+}
+
+.empty-history{
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#8F8CA8;
+}
+
+.empty-history h4{
+    color:#5A4CA8;
+    font-size:22px;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.empty-history p{
+    font-size:15px;
+}
+.history-item{
+    background:#fff;
+    border:1px solid #dbe4ff;
+    border-radius:10px;
+    padding:15px;
+    margin-bottom:15px;
+}
+
+.history-item h5{
+    margin:0;
+    font-size:15px;
+    font-weight:600;
+}
+
+.history-item p{
+    margin:8px 0;
+    color:#6b7280;
+}
+
+.view-history-btn{
+    background:none;
+    border:none;
+    color:#5b5fc7;
+    font-weight:600;
+    cursor:pointer;
+    padding:0;
+}
+
+.view-history-btn:hover{
+    text-decoration:underline;
+}
+/* =========================================
+   PROFILE CARD
+========================================= */
+
+.profile-card{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:18px;
+
+    border-top:1px solid #edf0fb;
+
+    background:#ffffff;
+
+    flex-shrink:0;
+}
+
+/* Avatar */
+
+.profile-avatar{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:18px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    background:linear-gradient(
+        135deg,
+        #AFC7E9,
+        #BCA8E8
+    );
+
+    box-shadow:0 6px 18px rgba(175,199,233,.35);
+}
+
+/* Name + Email */
+
+.profile-details{
+
+    flex:1;
+}
+
+.profile-name{
+
+    font-size:15px;
+
+    font-weight:700;
+
+    color:#423f7b;
+}
+
+.profile-email{
+
+    font-size:12px;
+
+    color:#8c8fa7;
+
+    margin-top:2px;
+
+    word-break:break-word;
+}
+
+/* =========================================
+   THREE DOT BUTTON
+========================================= */
+
+.profile-menu-wrapper{
+
+    position:relative;
+}
+
+.profile-menu-btn{
+
+    width:34px;
+
+    height:34px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:transparent;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    cursor:pointer;
+
+    transition:.25s;
+}
+
+.profile-menu-btn:hover{
+
+    background:#f4f6ff;
+}
+
+/* =========================================
+   MENU
+========================================= */
+
+.profile-menu{
+
+    position:absolute;
+
+    right:0;
+
+    bottom:45px;
+
+    width:190px;
+
+    background:#ffffff;
+
+    border-radius:14px;
+
+    border:1px solid #e8ebf8;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.12);
+
+    overflow:hidden;
+
+    z-index:50;
+}
+
+/* Menu Items */
+
+.profile-menu-item{
+
+    width:100%;
+
+    border:none;
+
+    background:white;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:13px 16px;
+
+    font-size:14px;
+
+    color:#4b4b6b;
+
+    cursor:pointer;
+
+    transition:.2s;
+}
+
+.profile-menu-item:hover{
+
+    background:#f6f7fd;
+}
+
+.profile-menu-item:last-child{
+
+    color:#cc4f63;
+}
+
+/* ================= Comparison Summary ================= */
+
+.summary-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#FCFAFE;
+
+    border:1px solid #ECE8F6;
+
+    border-radius:22px;
+
+    padding:28px 30px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(175,199,233,.18);
+}
+
+/* Overall Match / Order ID */
+
+.summary-label{
+
+    display:block;
+
+    color:#6B5AA7;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+
+    margin-bottom:8px;
+}
+
+.match-score{
+
+    color:#6F63C7;
+
+    font-size:46px;
+
+    font-weight:700;
+
+    margin:0;
+}
+
+.summary-card h3{
+
+    color:#5E4F9B;
+
+    font-size:28px;
+
+    font-weight:700;
+
+    margin:0;
+}
+
+/* ================= Rules ================= */
+
+.rules-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+    margin-top:10px;
+}
+
+.rule-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    padding:22px;
+
+    background:#ffffff;
+
+    border:1px solid #ECE8F6;
+
+    border-radius:20px;
+
+    box-shadow:0 8px 20px rgba(175,199,233,.12);
+
+    transition:.25s;
+}
+
+.rule-card:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 12px 28px rgba(175,199,233,.18);
+}
+
+/* Rule Heading */
+
+.rule-card h5{
+
+    color:#5E4F9B;
+
+    font-size:17px;
+
+    font-weight:700;
+
+    margin-bottom:12px;
+}
+
+/* Expected & Extracted */
+
+.rule-card small{
+
+    display:block;
+
+    color:#7E89AE;
+
+    font-size:14px;
+
+    line-height:1.7;
+}
+
+.rule-card small strong{
+
+    color:#5E4F9B;
+
+    font-weight:700;
+}
+
+/* PASS / FAIL Badge */
+
+.pass{
+
+    background:#E6F8EC;
+
+    color:#2E9A52;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    min-width:75px;
+
+    text-align:center;
+}
+
+.fail{
+
+    background:#FFE7E7;
+
+    color:#D64545;
+
+    padding:8px 18px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    min-width:75px;
+
+    text-align:center;
+}
+/* ================= Uploaded Document ================= */
+
+.document-summary{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+    margin-top:15px;
+}
+
+.document-field{
+
+    background:#FCFAFE;
+
+    border:1px solid #ECE8F6;
+
+    border-radius:20px;
+
+    padding:22px;
+
+    box-shadow:0 8px 18px rgba(175,199,233,.12);
+}
+
+.document-label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#6B5AA7;
+
+    font-size:13px;
+
+    font-weight:700;
+
+    letter-spacing:1px;
+
+    text-transform:uppercase;
+}
+
+.document-value{
+
+    color:#5E4F9B;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    word-break:break-word;
+}
+
+.document-description{
+
+    color:#7E89AE;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    white-space:pre-wrap;
+
+    word-break:break-word;
+}
